@@ -1,0 +1,15 @@
+name: Extension request
+description: Request a new anime site integration
+title: '[Request] '
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site name and public URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Integration details
+      description: Describe the detection needs and legitimate access requirements.
