@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "url": "https://animex.one/watch/example-show-67890-episode-12.5",
+  "html": "<title>Example Show Episode 12.5 English Sub/Dub - AnimeX</title>",
+  "players": [],
+  "expected": {
+    "title": "Example Show",
+    "episode": "12.5",
+    "anilist_id": 67890
+  }
+}

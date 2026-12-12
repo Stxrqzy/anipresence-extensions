@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "url": "https://animex.one/watch/the-summer-hikaru-died-177689-episode-1",
+  "html": "<title>The Summer Hikaru Died Episode 1 English Sub/Dub - AnimeX</title>",
+  "players": [
+    {
+      "id": "plyr",
+      "frame_url": "https://plyr.animex.one/e/the-summer-hikaru-died-erx4l/1?lang=sub&autoplay=1",
+      "position": 92.5,
+      "duration": 1371.21,
+      "paused": false,
+      "rate": 1
+    }
+  ],
+  "expected": {
+    "title": "The Summer Hikaru Died",
+    "episode": "1",
+    "anilist_id": 177689,
+    "player": {
+      "id": "plyr",
+      "position": 92.5,
+      "duration": 1371.21,
+      "paused": false,
+      "rate": 1,
+      "seeking": false,
+      "ended": false
+    }
+  }
+}
