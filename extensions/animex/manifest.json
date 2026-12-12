@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "animex",
+  "name": "AnimeX",
+  "version": "1.0.0",
+  "description": "Unofficial declarative detector for AnimeX (animex.one). Extracts the series title, AniList ID and episode label from AnimeX watch pages and reads playback from the AnimeX player iframe.",
+  "author": "AnimeX extension contributors",
+  "license": "MIT",
+  "homepage": "https://animex.one/",
+  "rules": "rules.json",
+  "icon": "icon.png",
+  "compatibility": {
+    "app_min": "4.0.0",
+    "app_max": "4.99.99",
+    "bridge_min": "2.0.0",
+    "sdk": 1
+  },
+  "permissions": {
+    "domains": ["animex.one"],
+    "embedded_domains": ["plyr.animex.one"],
+    "capabilities": ["anime.detect", "player.read"]
+  }
+}

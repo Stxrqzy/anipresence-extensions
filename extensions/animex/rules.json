@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "title": [
+    {
+      "source": "title",
+      "transforms": [
+        {"op": "regex", "pattern": "^(.*)\\s+Episode\\s+[^\\s]+", "group": 1},
+        {"op": "collapse_space"},
+        {"op": "trim"}
+      ]
+    },
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/watch/(.*)-\\d+-episode-[^/]+/?$", "group": 1},
+        {"op": "slug"}
+      ]
+    },
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/watch/(.*)-episode-[^/]+/?$", "group": 1},
+        {"op": "slug"}
+      ]
+    }
+  ],
+  "episode": [
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/watch/.*-episode-([^/]+?)/?$", "group": 1},
+        {"op": "trim"}
+      ]
+    }
+  ],
+  "anilist_id": [
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/watch/.*-(\\d+)-episode-", "group": 1}
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "when": [
+    {"source": "path", "op": "starts_with", "value": "/watch/"}
+  ],
+  "players": ["video"]
+}
