@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "reanime",
+  "name": "Re:ANIME",
+  "version": "1.0.0",
+  "description": "Unofficial declarative detector for Re:ANIME (reanime.cz). Extracts the series title, episode label and AniList ID from Re:ANIME watch pages and reads playback from the embedded FlixCloud player.",
+  "author": "stxrqzy",
+  "license": "MIT",
+  "homepage": "https://reanime.cz/home",
+  "rules": "rules.json",
+  "icon": "icon.png",
+  "compatibility": {
+    "app_min": "4.0.0",
+    "app_max": "4.99.99",
+    "bridge_min": "2.0.0",
+    "sdk": 1
+  },
+  "permissions": {
+    "domains": ["reanime.cz"],
+    "embedded_domains": ["flixcloud.cc"],
+    "capabilities": ["anime.detect", "metadata.read", "player.read"]
+  }
+}
