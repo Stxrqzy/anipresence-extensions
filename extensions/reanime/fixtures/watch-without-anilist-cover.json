@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "url": "https://reanime.cz/watch/another-show-zzz999?ep=4",
+  "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Another Show - Episode 4 | Re:ANIME</title><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"TVEpisode\",\"name\":\"Another Show - Episode 4\",\"episodeNumber\":\"4\",\"description\":\"Watch Another Show Episode 4 free online on Re:ANIME.\",\"image\":\"https://reanime.cz/og.png\",\"thumbnailUrl\":\"https://reanime.cz/og.png\",\"duration\":\"PT24M\",\"url\":\"https://reanime.cz/watch/another-show-zzz999?ep=4\",\"partOfSeries\":{\"@type\":\"TVSeries\",\"name\":\"Another Show\",\"url\":\"https://reanime.cz/anime/another-show-zzz999\"},\"provider\":{\"@type\":\"Organization\",\"name\":\"Re:ANIME\",\"url\":\"https://reanime.cz\"}}</script></head><body></body></html>",
+  "players": [],
+  "expected": {
+    "title": "Another Show",
+    "episode": "4"
+  }
+}

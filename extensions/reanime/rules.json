@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "title": [
+    {
+      "source": "metadata",
+      "key": "partOfSeries.name",
+      "transforms": [
+        {"op": "collapse_space"},
+        {"op": "trim"}
+      ]
+    },
+    {
+      "source": "title",
+      "transforms": [
+        {"op": "regex", "pattern": "^(.*) - Episode [^|]+", "group": 1},
+        {"op": "collapse_space"},
+        {"op": "trim"}
+      ]
+    },
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/(?:[a-z]{2}/)?watch/(.+?)-[a-z0-9]{6}/?$", "group": 1},
+        {"op": "slug"}
+      ]
+    },
+    {
+      "source": "path",
+      "transforms": [
+        {"op": "regex", "pattern": "^/(?:[a-z]{2}/)?watch/([^/?]+)", "group": 1},
+        {"op": "slug"}
+      ]
+    }
+  ],
+  "episode": [
+    {
+      "source": "query",
+      "key": "ep",
+      "transforms": [
+        {"op": "trim"},
+        {"op": "number"}
+      ]
+    },
+    {
+      "source": "title",
+      "transforms": [
+        {"op": "regex", "pattern": "Episode\\s+(\\d+(?:\\.\\d+)?)", "group": 1}
+      ]
+    },
+    {
+      "source": "metadata",
+      "key": "episodeNumber",
+      "transforms": [
+        {"op": "trim"}
+      ]
+    }
+  ],
+  "anilist_id": [
+    {
+      "source": "metadata",
+      "key": "image",
+      "transforms": [
+        {"op": "regex", "pattern": "bx(\\d+)", "group": 1}
+      ]
+    },
+    {
+      "source": "metadata",
+      "key": "thumbnailUrl",
+      "transforms": [
+        {"op": "regex", "pattern": "bx(\\d+)", "group": 1}
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "when": [
+    {"source": "path", "op": "matches", "value": "^/(?:[a-z]{2}/)?watch/"}
+  ],
+  "players": ["video"]
+}

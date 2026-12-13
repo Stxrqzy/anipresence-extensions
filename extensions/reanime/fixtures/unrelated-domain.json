@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "url": "https://unrelated.example.com/watch/xiao-bing-chuanqi-xbazd3?ep=1",
+  "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Xiao Bing Chuanqi - Episode 1 | Re:ANIME</title><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"TVEpisode\",\"name\":\"Xiao Bing Chuanqi - Episode 1\",\"episodeNumber\":\"1\",\"description\":\"Watch Xiao Bing Chuanqi Episode 1 free online on Re:ANIME.\",\"image\":\"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137708-oj6cKgygIyDh.png\",\"thumbnailUrl\":\"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137708-oj6cKgygIyDh.png\",\"duration\":\"PT24M\",\"url\":\"https://reanime.cz/watch/xiao-bing-chuanqi-xbazd3?ep=1\",\"partOfSeries\":{\"@type\":\"TVSeries\",\"name\":\"Xiao Bing Chuanqi\",\"url\":\"https://reanime.cz/anime/xiao-bing-chuanqi-xbazd3\"},\"provider\":{\"@type\":\"Organization\",\"name\":\"Re:ANIME\",\"url\":\"https://reanime.cz\"}}</script></head><body></body></html>",
+  "players": [],
+  "expected": null
+}
