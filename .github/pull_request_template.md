@@ -1,6 +1,11 @@
-## Extension ID, version and publisher ownership evidence
+## Kind, ID, version and GitHub publisher ownership evidence
 
-## Domains, capabilities and compatibility
+## Creative content: export/preview checks, artwork rights and attribution
+
+For creative submissions, include `creative/<kind>/<id>/<version>/content.apcontent`
+and the `creative-publishers.json` mapping. Skip extension-only questions.
+
+## Extensions: domains, capabilities and compatibility
 
 ## Fixture results and live checks (list these separately)
 
